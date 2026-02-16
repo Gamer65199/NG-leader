@@ -3,31 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NG Leader Bewerbung - Junior Black</title>
+  <title>NG Leader Bewerbung - Daniel Carter</title>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     body { margin:0; font-family:'Roboto',sans-serif; background:#000; color:#e5e7eb; overflow-x:hidden; }
-    header { position:fixed; top:0; width:100%; background:linear-gradient(90deg,#000,#0f172a,#1e3a8a); padding:15px 50px; display:flex; justify-content:space-between; align-items:center; z-index:1000; border-bottom:2px solid #2563eb; box-shadow:0 4px 10px rgba(0,0,0,0.5); }
-    header h1 { color:#e5e7eb; font-size:1.4rem; margin:0; font-weight:700; }
-    nav a { color:#e5e7eb; margin-left:20px; text-decoration:none; font-weight:700; font-size:1rem; cursor:pointer; transition:0.3s; display:flex; align-items:center; }
-    nav a i { margin-right:8px; }
+    header { position:fixed; top:0; width:100%; background:linear-gradient(90deg,#000,#0f172a,#1e3a8a); padding:15px 0; display:flex; flex-direction:column; align-items:center; z-index:1000; border-bottom:2px solid #2563eb; box-shadow:0 4px 10px rgba(0,0,0,0.5); }
+    header h1 { color:#e5e7eb; font-size:1.4rem; margin:0 0 10px 0; font-weight:700; text-align:center; }
+    nav { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:5px; padding:0 20px; }
+    nav a { color:#e5e7eb; margin:0 10px; text-decoration:none; font-weight:700; font-size:0.95rem; cursor:pointer; transition:0.3s; display:flex; align-items:center; white-space:nowrap; }
+    nav a i { margin-right:6px; }
     nav a:hover { color:#60a5fa; transform:scale(1.1); }
-    section { display:none; padding:120px 20px; max-width:1000px; margin:auto; min-height:100vh; display:flex; flex-direction:column; justify-content:flex-start; align-items:flex-start; text-align:left; animation:fadeIn 1s ease; }
+    section { display:none; padding:140px 20px 60px; max-width:1000px; margin:auto; min-height:100vh; display:flex; flex-direction:column; justify-content:flex-start; align-items:flex-start; text-align:left; animation:fadeIn 1s ease; }
     h2 { color:#3b82f6; margin-bottom:30px; letter-spacing:2px; text-transform:uppercase; text-shadow:0 0 10px #2563eb; display:flex; align-items:center; }
     h2 i { margin-right:10px; color:#60a5fa; }
+    h3 { color:#60a5fa; margin-top:25px; margin-bottom:10px; }
     p, li { font-size:1.1rem; line-height:1.8; max-width:1000px; }
     ul { list-style:none; padding-left:0; margin-bottom:20px; display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:15px; }
+    ul.single-col { grid-template-columns: 1fr; }
     li { margin-bottom:10px; background:#111; padding:10px 15px; border-radius:8px; transition:0.3s; cursor:pointer; }
     li:hover { background:#1e3a8a; transform:scale(1.05); box-shadow:0 0 15px #2563eb; }
     .highlight { color:#60a5fa; font-weight:700; }
-    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; min-height:100vh; background:url('https://images.unsplash.com/photo-1604315171490-5c49de3cf53f?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover; position:relative; color:white; overflow:hidden; }
+    .hero { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; min-height:100vh; background:url('https://images.unsplash.com/photo-1604315171490-5c49de3cf53f?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover; position:relative; color:white; overflow:hidden; padding-top:100px; }
     .hero::before { content:''; position:absolute; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:0; }
     .hero h2, .hero p, .hero .btn { position:relative; z-index:1; }
     .hero h2 { color:#60a5fa; font-size:3rem; margin-bottom:20px; text-shadow:0 0 20px #2563eb; animation:fadeInDown 1s ease; }
     .hero p { font-size:1.2rem; max-width:700px; margin:0 auto 25px; text-shadow:0 0 10px #000; animation:fadeIn 1s ease 0.3s forwards; opacity:0; }
     .btn { background:#2563eb; color:#fff; padding:12px 25px; border-radius:10px; text-decoration:none; font-weight:700; display:inline-block; transition:0.3s; animation:fadeIn 1s ease 0.6s forwards; opacity:0; }
     .btn:hover { background:#3b82f6; transform:scale(1.05); }
+    .question { color:#9ca3af; font-weight:700; margin-top:20px; margin-bottom:5px; }
+    .answer { margin-bottom:15px; }
+    .concept-text { margin-bottom:15px; line-height:1.9; }
+    footer { text-align:center; padding:20px; color:#6b7280; border-top:1px solid #1e3a8a; }
 
     @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
     @keyframes fadeInDown { from {opacity:0; transform: translateY(-50px);} to {opacity:1; transform: translateY(0);} }
@@ -52,36 +59,55 @@
 </header>
 
 <section class="hero parallax">
-  <h2>Junior Black - NG Leader Bewerbung</h2>
+  <h2>Ethan Toast - NG Leader Bewerbung</h2>
   <p>Willkommen auf meiner interaktiven Bewerbung. Erfahre alles über meine Erfahrung, Ziele und das Konzept für die National Guard.</p>
-  <a class="btn" href="https://discord.com/users/nick216911" target="_blank"><i class="fab fa-discord"></i> Discord Kontakt</a>
 </section>
 
 <section id="ooc">
   <h2><i class="fas fa-user"></i>OOC Information</h2>
-  <p>Reallife-Name: <span class="highlight">Nick</span></p>
-  <p>Alter: <span class="highlight">25</span></p>
-  <p>Discord: <span class="highlight">nick216911</span></p>
-  <p>Seit wann auf Grand: <span class="highlight">24.04.2024</span></p>
-  <p>Durchschnittlich online: <span class="highlight">2-10 Stunden pro Tag</span></p>
+  <p>Reallife-Name: <span class="highlight">Efe</span></p>
+  <p>Alter: <span class="highlight">18</span></p>
 </section>
 
 <section id="ic">
   <h2><i class="fas fa-id-card"></i>IC Information</h2>
-  <p>Name + ID Server 3: <span class="highlight">Junior Black | ID: 101643</span></p>
-  <p>Jahre im Staat: <span class="highlight">43</span></p>
+  <p>Name: <span class="highlight">Daniel Carter</span></p>
+  <p>Server ID: <span class="highlight">135122</span></p>
+  <p>Visum: <span class="highlight">24</span></p>
 </section>
 
 <section id="orga">
   <h2><i class="fas fa-shield-alt"></i>Organisation</h2>
   <p>Ich bewerbe mich für den Leader Posten der <span class="highlight">National Guard</span>.</p>
-  <p>Begründung: Ich möchte General of the Army werden, da ich umfangreiche Erfahrung in staatlichen Organisationen habe...</p>
-  <p>Vize-Leader: <span class="highlight">Hansi Jackson</span> und <span class="highlight">Kai Predator</span></p>
+  <p>Ethan Toast | ID: <span class="highlight">146702</span></p>
+
+  <p class="question">Hast du bereits Erfahrung mit der Gestaltung und Pflege eines Forums Bereiches?</p>
+  <p class="answer">Leider habe ich diese noch nicht, könnte mir diese jedoch von Kollegen anlernen lassen.</p>
+
+  <p class="question">Hast du die Regeln für den Leader gelesen und stimmst du dem zu?</p>
+  <p class="answer">Ich habe die Regeln des Leader gelesen, somit stimme ich den Server Regeln der Leaderschaft zu, und halte mich daran.</p>
 </section>
 
 <section id="konzept">
   <h2><i class="fas fa-bullseye"></i>Konzept & Ziele</h2>
-  <p>Meine Ziele: Realistische, funktionsfähige Armee, bessere Kommunikation, Waffenkonvois optimieren, Zusammenarbeit mit Orgas stärken, Air Force, MP, Medics Aufgaben ausbauen, globale Events organisieren wie M.A.N.F oder Katastropheneinsätze.</p>
+
+  <p class="concept-text">Als Leiter der Organisation NG (National Guard) habe ich das Ziel, die Sicherheit und Ordnung auf und um dem Fort sowie dem Staat LS zu gewährleisten. Wir arbeiten hart daran, den Staat sowie die Bürger und Bürgerinnen vor Katastrophen und Terror Maßnahmen zu schützen und selbstverständlich dafür zu sorgen, dass die Kollegen der anderen Staates mit genügend Material versorgt werden.</p>
+
+  <p class="concept-text">Wir setzen auf professionelle Militärarbeiten, klare Kommunikation und effektive Zusammenarbeit mit anderen Behörden. Unsere Mitarbeiter werden regelmäßig geschult und weitergebildet, um immer auf dem neuesten Stand der Technik und Taktik zu sein.</p>
+
+  <p class="concept-text">Wir arbeiten aktiv daran, die Beziehung zur Gemeinschaft zu verbessern, indem wir an öffentlichen Veranstaltungen teilnehmen, und Globale Events durchzuführen sowie Bürger einen sicheren Arbeitsplatz bieten. Unser oberstes Ziel ist es, eine sichere und gerechte Gesellschaft für alle Bürger von Los Santos zu schaffen, und wir setzen alles daran, dieses Ziel zu erreichen.</p>
+
+  <p class="concept-text">Zudem möchten wir einen guten und zuverlässigen Arbeitsplatz den Bürgern bieten, wo auch schon die kleinsten ganz groß werden können.</p>
+
+  <h3>Abteilungen & Struktur</h3>
+  <ul class="single-col">
+    <li>Die Abteilungen werden so aufgebaut, dass es mind. 2 - 4 Kameraden gibt die in allen anderen Abteilungen aushelfen können falls mal an einem Tag in einer Abteilung not am Mann ist.</li>
+    <li>Streifen Freigabe wird täglich ab 22:00 Uhr gestattet, um den Spaß im Alltag der Soldaten aufrechtzuerhalten.</li>
+    <li>Eigene Abteilung für Benson Fahrer, die im WK die Führung übernehmen und es weniger dazu kommen muss, andere Orgas zu spalten, weil wir kein Personal dafür haben.</li>
+    <li><span class="highlight">MP:</span> Neue Aufgabenbereiche wie z.B. in Los-Santos oder San Andreas Streife fahren, um Soldaten aufzugreifen, die sich vor dem Dienst drücken. (ab 18:00 Uhr bis 22:00 Uhr)</li>
+    <li><span class="highlight">Medics:</span> Neue Aufgabenbereiche wie z.B. Zusammenarbeit mit dem EMS in Events erste Hilfe zu leisten.</li>
+    <li><span class="highlight">Spezialeinheit:</span> Neue Aufgabenbereiche wie z.B. Fallschirmjäger, Scharfschützeneinheit, Eventleitung, eine Art KSK Truppe, um den anderen Spezialeinheiten der Orgas zu helfen bei Spezialeinsätzen.</li>
+  </ul>
 </section>
 
 <section id="ranks">
@@ -122,34 +148,46 @@
 
 <section id="events">
   <h2><i class="fas fa-calendar-alt"></i>Events der NG</h2>
-  <ul>
-    <li>U-Boot Verteidigung</li>
-    <li>Flugzeugträger Verteidigung</li>
-    <li>Bank Verteidigung</li>
-    <li>Geldtransporter Konvoi</li>
-    <li>Waffenkonvoi</li>
-    <li>Fort Zancudo Verteidigung</li>
-    <li>Informant 1 & 2 Verteidigung</li>
-    <li>Schutz des NG Fort</li>
+  <ul class="single-col">
+    <li><span class="highlight">U-Boot</span> - Verteidigung der U-Boote (Freiwillig)</li>
+    <li><span class="highlight">Flugzeugträger</span> - Verteidigung des Flugzeugträgers</li>
+    <li><span class="highlight">Bank Verteidigung</span> - Verteidigung der Maze Bank</li>
+    <li><span class="highlight">Geldtransporter</span> - Begleiten des Geldtransporters in einem Konvoi</li>
+    <li><span class="highlight">Waffenkonvoi</span></li>
+    <li><span class="highlight">Fort Zancudo Verteidigung</span></li>
+    <li><span class="highlight">Informant 1</span> - Informanten Verteidigung</li>
+    <li><span class="highlight">Informant 2</span> - Versuchter Fahrzeugdiebstahl der Gangs</li>
+    <li><span class="highlight">Schutz des NG Fort</span> - Verteidigung</li>
   </ul>
 </section>
 
 <section id="roleplay">
   <h2><i class="fas fa-theater-masks"></i>Roleplay Konzept</h2>
-  <p>Professionelles, realistisches Roleplay. Fokus auf Aufgaben, Hierarchie, Kommunikation, Schulungen und Weiterbildung, Feedbackrunden und positive Atmosphäre.</p>
+  <p class="concept-text">Das Roleplay der National Guard sollte professionell und realistisch verlaufen. Die Units sollten sich auf ihre jeweiligen Aufgaben konzentrieren, wie Event-Abarbeitung, Soldaten Kontrolle, Ermittlungen gegen Soldaten, die sich nicht ans Gesetz sowie Militärgesetz halten.</p>
+
+  <p class="concept-text">Es sollte eine klare Hierarchie geben, aber auch eine offene Kommunikation und Zusammenarbeit zwischen Kameraden/Kameradinnen. Die Mitarbeiter sollten geschult werden und regelmäßig an Weiterbildungen teilnehmen, um ihre Fähigkeiten zu verbessern und auf dem neuesten Stand zu bleiben.</p>
+
+  <p class="concept-text">Es ist wichtig, dass die National Guard ein respektvolles und unterstützendes Arbeitsumfeld bietet, in dem jeder Mitarbeiter sich wohl und geschätzt fühlt. Regelmäßige Besprechungen und Feedbackrunden sollten stattfinden, um Probleme anzusprechen und Verbesserungsvorschläge zu diskutieren.</p>
+
+  <p class="concept-text">Es ist wichtig, dass alle Mitarbeiter motiviert und engagiert sind, um ihre Aufgaben mit Professionalität und Engagement zu erfüllen. Insgesamt sollte die National Guard ein Vorbild für andere Organisationen sein und eine positive und vertrauenswürdige Beziehung zur Bevölkerung aufbauen.</p>
+
+  <p class="concept-text">Es ist wichtig, dass die Mitarbeiter stolz auf ihre Arbeit sind und sich für die Sicherheit und das Wohl der Bürger von San Andreas und Los Santos einsetzen.</p>
 </section>
 
 <section id="docs">
   <h2><i class="fas fa-file-alt"></i>Dokumente & Danksagung</h2>
-  <ul>
-    <li>Ausbildungsdokumente: Ersteinweisung, Fahrsicherheit, Flugsicherheit, Funkschulung, Taktik, Verhalten im Dienst, Dienst an der Waffe</li>
-    <li>Dienstblatt: Überblick über Mitarbeiter, Schulungen, Regeln</li>
+  <h3>Die wichtigsten Dokumente:</h3>
+  <ul class="single-col">
+    <li><span class="highlight">Ausbildungsdokumente:</span> Ersteinweisung, Fahrsicherheit, Flugsicherheit, Funkschulung, Taktisches Verständnis, Einsatz & Verhalten im Dienst, Dienst an der Waffe</li>
+    <li><span class="highlight">Dienstblatt:</span> Ein Dienstblatt, welches Überblick über die Mitarbeiter, Schulungen, den Internen und die Allg. Regeln im Dienst verleiht.</li>
   </ul>
-  <p>Danksagung: Ich, Junior Black, möchte Spaß, Motivation und Schutz für die Spieler auf dem Server bieten.</p>
+  <h3>Danksagung</h3>
+  <p>Ich, Daniel Carter, möchte Spaß und Motivation mit den vielen Spielern auf diesem Server erleben und eine gute National Guard aufbauen, um weiterhin den Menschen Schutz und Sicherheit bieten zu können.</p>
+  <p>Ich bedanke mich vielmals für das lesen meiner Bewerbung und freue mich auf eine Rückmeldung!</p>
 </section>
 
 <footer>
-  <p>© 2026 NG Leader Bewerbung - Junior Black</p>
+  <p>&copy; 2026 NG Leader Bewerbung - Daniel Carter</p>
 </footer>
 
 <script>
